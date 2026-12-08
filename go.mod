@@ -1,9 +1,9 @@
 module github.com/davidspek/go-iap-tunnel
 
-go 1.25.6
+go 1.26
 
 require (
-	github.com/coder/websocket v1.8.14
+	github.com/coder/websocket v1.8.16
 	github.com/stretchr/testify v1.11.1
 	golang.org/x/oauth2 v0.34.0
 	golang.org/x/sync v0.19.0
